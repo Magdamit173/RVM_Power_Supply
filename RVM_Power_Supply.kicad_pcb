@@ -43,6 +43,7 @@
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
+				(color "Blue")
 				(thickness 0.01)
 			)
 			(layer "F.Cu"
@@ -62,6 +63,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
+				(color "Blue")
 				(thickness 0.01)
 			)
 			(layer "B.Paste"
@@ -16369,7 +16371,7 @@
 	(footprint "Logo_bitmap:Logo_bitmap"
 		(layer "B.Cu")
 		(uuid "eddd734b-f9cb-4765-be82-96e6fc363671")
-		(at 111.508029 121.340203 180)
+		(at 165 123 180)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "B.SilkS")
@@ -16808,8 +16810,21 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "REV 1.0  | 2026  |  magdamit173.vercel.app\n"
+		(at 166 61 0)
+		(layer "B.SilkS")
+		(uuid "ac3ac00d-3eb4-4197-b8fb-bae4d890e9af")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "RVY NADEVAT"
-		(at 109 123 -0)
+		(at 162.491971 124.659797 -0)
 		(layer "B.SilkS")
 		(uuid "5d6ae391-f747-40c5-a049-f4bda7b73a29")
 		(effects
